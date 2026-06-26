@@ -3,6 +3,7 @@ import { createBrowserRouter } from 'react-router-dom'
 import App from '../App'
 import HomePage from '../pages/HomePage'
 import PostPage from '../pages/PostPage'
+import FavoritesPage from '../pages/FavoritesPage'
 
 // createBrowserRouter 创建路由实例
 const router = createBrowserRouter([
@@ -17,6 +18,10 @@ const router = createBrowserRouter([
       {
         path: 'post/:id',     // 动态路由：:id 匹配任意值
         element: <PostPage />
+      },
+      {
+        path: 'favorites',
+        element: <FavoritesPage />
       }
     ]
   }
